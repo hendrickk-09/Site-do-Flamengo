@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: 0;
+}
+
+body {
+    background-image: linear-gradient(to left, white, rgb(250, 25, 25), black);
+}
+
+header {
+    background-image: linear-gradient(to right, rgb(255, 0, 0), rgb(0, 0, 0));
+    margin: auto;
+    margin-top: 30px;
+    width: 1000px;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 10px 10px 20px red;
+}
+
+div {
+    text-align: center;
+}
+
+a {
+    color: white;
+    padding: 30px;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bg {
+    background-image: linear-gradient(45deg, red, black);
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 30px;
+    border-radius: 20px;
+    width: 700px;
+}
+
